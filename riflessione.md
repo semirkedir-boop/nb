@@ -7,10 +7,10 @@ Ho capito che un modello può dare risposte senza avere una vera conoscenza. Pu�
 Se faccio domande precise e aggiungo esempi, ottengo risposte migliori.
 
 ## 3. Lezione 3
-Con l'editor posso creare file, controllare le modifiche e usare Git.
+quando chiedo una modifica devo dire cosa cambiare,come e cosa non toccare,cosi il cambiamento e piccolo e facile da controllare
 
 ## 4. Lezione 4
-Ho imparato a controllare le risposte invece di crederci subito.
+scrivo le regole una volta e valgono per ogni richesta,ma devo sempre leggere il diff per controllare le modifiche.
 
 ## 5. Lezione 5
-È meglio lavorare a piccoli passi: fare una prova, controllare il risultato e correggere gli errori.
+L agente legge tutto,anche ordini nascosti, quindi devo leggere ogni diff e controllare le modifiche.
